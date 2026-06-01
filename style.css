@@ -67,3 +67,20 @@ nav {
   border-radius: 50%;
   background-color: #e8f4f8;
 }
+
+.nav-menu__subitems {
+  display: none;
+  margin-top: 10px;
+}
+
+.nav-menu__item--open .nav-menu__subitems {
+  display: block;
+}
+
+.nav-menu__subitem {
+  padding: 8px 12px;
+  margin-top: 6px;
+  background-color: white;
+  border-radius: 8px;
+  font-size: 16px;
+}
